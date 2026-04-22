@@ -1,0 +1,6 @@
+selenium
+webdriver-manager
+google-generativeai
+beautifulsoup4
+requests
+psutil
